@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "apple-productivity": {
+      "command": "node",
+      "args": ["/Users/ryanputka/git/personal/mcp/dist/index.js"],
+      "cwd": "/Users/ryanputka/git/personal/mcp"
+    }
+  }
+}
